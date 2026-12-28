@@ -36,3 +36,15 @@
   origversion: null
   status: rolling
   summary: Minimal, customizable and neofetch-like weather CLI based on rainy
+- repo: vaur
+  srcname: stormy
+  binname: stormy
+  visiblename: stormy
+  version: 0.3.2
+  origversion: 0.3.2-1
+  status: outdated
+  summary: minimal, customizable, and neofetch-like weather CLI
+  maintainers:
+    - shm@aur
+  licenses:
+    - MIT
